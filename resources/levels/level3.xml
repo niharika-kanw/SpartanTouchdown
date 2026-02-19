@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<level width="20000" height="1024" start-y="796" start-x="788">
+	<declarations>
+		<background id="i002" image="background3.png"/>
+		<platform id="i005" left-image="lavaBlockLeft.png" mid-image="lavaBlockMid.png" right-image="lavaBlockRight.png"/>
+		<platform id="i015" left-image="lavaRockLeft.png" mid-image="lavaRockMid.png" right-image="lavaRockRight.png"/>
+		<wall id="i006" image="wall1.png"/>
+		<wall id="i007" image="wall2.png"/>
+		<coin id="i008" image="coin10.png" value="10"/>
+		<coin id="i009" image="coin100.png" value="100"/>
+		<power-up id="i010" image="sparty.png"/>
+		<goalpost id="i011" image="goalpost.png"/>
+		<enemy id="i012" image="U-M.png"/>
+		<enemy id="i013" image="ND.png"/>
+		<bowser id="i014" image="bowser.png"/>
+	</declarations>
+	<items>
+		<background id="i002" x="-2048" y="512"/>
+		<background id="i002" x="-1024" y="512"/>
+		<background id="i002" x="0" y="512"/>
+		<background id="i002" x="2393" y="512"/>
+		<background id="i002" x="4786" y="512"/>
+		<background id="i002" x="7179" y="512"/>
+		<background id="i002" x="9572" y="512"/>
+		<background id="i002" x="11965" y="512"/>
+		<background id="i002" x="14358" y="512"/>
+		<background id="i002" x="16751" y="512"/>
+		<background id="i002" x="19144" y="512"/>
+		<platform id="i015" x="1788" y="900" width="2000" height="32"/>
+		<platform id="i005" x="1100" y="760" width="200" height="32"/>
+		<coin id="i008" x="1250" y="500"/>
+		<platform id="i005" x="1450" y="560" width="200" height="32"/>
+		<coin id="i008" x="1450" y="300"/>
+		<platform id="i005" x="1750" y="360" width="200" height="32"/>
+		<coin id="i008" x="1750" y="160"/>
+		<platform id="i005" x="2050" y="140" width="200" height="32"/>
+		<enemy id="i013" x="1600" y="825"/>
+		<coin id="i009" x="2510" y="720"/>
+		<coin id="i008" x="2610" y="720"/>
+		<coin id="i009" x="2710" y="720"/>
+		<coin id="i009" x="2510" y="640"/>
+		<coin id="i008" x="2610" y="640"/>
+		<coin id="i009" x="2710" y="640"/>
+		<wall id="i007" x="2788" y="740" width="64" height="420"/>
+		<wall id="i007" x="2788" y="320" width="64" height="420"/>
+		<platform id="i005" x="2499" y="117" width="320" height="32"/>
+		<platform id="i005" x="2948" y="94" width="320" height="32"/>
+		<power-up id="i010" x="2970" y="720"/>
+		<platform id="i015" x="3300" y="900" width="380" height="32"/>
+		<platform id="i015" x="4200" y="900" width="380" height="32"/>
+		<coin id="i009" x="3200" y="840"/>
+		<coin id="i009" x="3300" y="840"/>
+		<coin id="i009" x="3400" y="840"/>
+		<coin id="i009" x="3480" y="840"/>
+		<platform id="i005" x="4700" y="675" width="240" height="32"/>
+		<coin id="i009" x="4720" y="250"/>
+		<platform id="i005" x="4380" y="450" width="220" height="32"/>
+		<coin id="i009" x="4380" y="560"/>
+		<platform id="i005" x="4700" y="300" width="220" height="32"/>
+		<coin id="i008" x="5000" y="100"/>
+
+		<wall id="i006" x="5600" y="700" width="128" height="520"/>
+		<platform id="i005" x="5600" y="440" width="640" height="32"/>
+		<coin id="i008" x="6050" y="50"/>
+		<wall id="i006" x="6500" y="700" width="128" height="520"/>
+		<platform id="i005" x="6500" y="440" width="128" height="32"/>
+		<coin id="i009" x="6950" y="50"/>
+		<wall id="i006" x="7400" y="700" width="128" height="520"/>
+		<platform id="i005" x="7400" y="440" width="640" height="32"/>
+		<coin id="i008" x="7850" y="50"/>
+		<wall id="i006" x="8300" y="700" width="128" height="520"/>
+		<platform id="i005" x="8300" y="440" width="128" height="32"/>
+		<coin id="i008" x="8750" y="50"/>
+		<wall id="i006" x="9000" y="700" width="128" height="520"/>
+		<platform id="i005" x="9000" y="440" width="128" height="32"/>
+		<coin id="i009" x="9000" y="50"/>
+
+		<platform id="i005" x="9400" y="460" width="180" height="32"/>
+		<platform id="i005" x="9700" y="600" width="360" height="32"/>
+		<coin id="i009" x="9700" y="540"/>
+		<enemy id="i013" x="9700" y="525"/>
+		<platform id="i005" x="10000" y="420" width="180" height="32"/>
+		<platform id="i005" x="10300" y="580" width="360" height="32"/>
+		<coin id="i009" x="10300" y="520"/>
+		<enemy id="i012" x="10300" y="505"/>
+		<platform id="i005" x="10600" y="440" width="180" height="32"/>
+		<platform id="i005" x="10920" y="600" width="360" height="32"/>
+		<enemy id="i012" x="10920" y="525"/>
+		<coin id="i009" x="10920" y="540"/>
+		<platform id="i005" x="11280" y="420" width="180" height="32"/>
+		<platform id="i005" x="11650" y="580" width="360" height="32"/>
+		<enemy id="i013" x="11650" y="505"/>
+		<coin id="i009" x="11650" y="520"/>
+		<platform id="i005" x="11920" y="400" width="180" height="32"/>
+		<platform id="i005" x="12200" y="560" width="360" height="32"/>
+		<enemy id="i012" x="12200" y="485"/>
+		<coin id="i009" x="12200" y="500"/>
+		<platform id="i005" x="12580" y="380" width="180" height="32"/>
+		<platform id="i005" x="12840" y="540" width="360" height="32"/>
+		<enemy id="i013" x="12840" y="465"/>
+		<coin id="i009" x="12840" y="480"/>
+		<platform id="i005" x="13120" y="360" width="180" height="32"/>
+		<platform id="i005" x="13480" y="520" width="360" height="32"/>
+		<enemy id="i012" x="13570" y="445"/>
+		<coin id="i009" x="13570" y="460"/>
+
+		<platform id="i005" x="13740" y="340" width="256" height="32"/>
+		<wall id="i006" x="13620" y="260" width="16" height="128"/>
+		<coin id="i008" x="13860" y="280"/>
+
+		<platform id="i015" x="14100" y="900" width="1800" height="32"/>
+		<coin id="i009" x="14300" y="840"/>
+		<enemy id="i012" x="13850" y="825"/>
+		<enemy id="i013" x="14450" y="825"/>
+		<enemy id="i012" x="14850" y="825"/>
+		<coin id="i008" x="13250" y="840"/>
+		<coin id="i008" x="13250" y="780"/>
+		<coin id="i008" x="13700" y="840"/>
+		<coin id="i008" x="13700" y="780"/>
+		<coin id="i008" x="13950" y="840"/>
+		<coin id="i008" x="13950" y="780"/>
+		<coin id="i008" x="14200" y="840"/>
+		<coin id="i008" x="14200" y="780"/>
+		<coin id="i008" x="14450" y="840"/>
+		<coin id="i008" x="14450" y="780"/>
+		<coin id="i008" x="14700" y="840"/>
+		<coin id="i008" x="14700" y="780"/>
+		<coin id="i008" x="14950" y="840"/>
+		<coin id="i008" x="14950" y="780"/>
+		<platform id="i005" x="14200" y="520" width="256" height="32"/>
+		<wall id="i006" x="14080" y="440" width="16" height="128"/>
+		<coin id="i009" x="14200" y="460"/>
+		<platform id="i005" x="14700" y="480" width="256" height="32"/>
+		<platform id="i005" x="15100" y="668" width="128" height="32"/>
+
+		<platform id="i005" x="15150" y="436" width="128" height="32"/>
+		<platform id="i015" x="16000" y="150" width="1600" height="32"/>
+		<coin id="i009" x="16700" y="260"/>
+
+		<platform id="i015" x="17500" y="700" width="1600" height="32"/>
+		<bowser id="i014" x="18000" y="584"/>
+		<goalpost id="i011" x="18250" y="584"/>
+	</items>
+</level>
